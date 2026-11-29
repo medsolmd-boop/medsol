@@ -28,7 +28,7 @@ export default function TermsPage() {
         ])}
       />
 
-      <section className="section-surface border-b py-16 md:py-20">
+      <section className="section-surface border-b pb-14 pt-[calc(var(--navbar-height)+var(--topbar-height)+2.5rem)] md:pb-16 md:pt-[calc(var(--navbar-height)+var(--topbar-height)+3rem)]">
         <Container className="max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-secondary">
             Legal
@@ -45,7 +45,7 @@ export default function TermsPage() {
         </Container>
       </section>
 
-      <section className="py-14 md:py-16">
+      <section className="pb-16 pt-12 md:pb-20 md:pt-14">
         <Container className="max-w-3xl space-y-10 text-base leading-relaxed text-muted">
           <TermsSection title="SMS Terms of Service">
             <p>

@@ -15,6 +15,7 @@ export const contactInquirySchema = z.object({
     .trim()
     .min(10, "Please share a bit more detail")
     .max(4000),
+  smsConsent: z.boolean().optional(),
 });
 
 export type ContactInquiry = z.infer<typeof contactInquirySchema>;

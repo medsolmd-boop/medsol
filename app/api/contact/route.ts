@@ -36,6 +36,7 @@ export async function POST(request: Request) {
           practice: inquiry.practiceName,
           service: inquiry.service,
           message: inquiry.message,
+          smsConsent: inquiry.smsConsent ? "Yes" : "No",
           _subject: `Consultation inquiry from ${inquiry.name} — ${inquiry.practiceName}`,
           _replyto: inquiry.email,
           _template: "table",

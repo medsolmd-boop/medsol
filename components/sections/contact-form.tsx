@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -33,6 +34,7 @@ export function ContactForm() {
       phone: "",
       service: "",
       message: "",
+      smsConsent: false,
     },
   });
 
@@ -183,6 +185,37 @@ export function ContactForm() {
                 {...register("message")}
               />
             </Field>
+
+            <div className="space-y-3 rounded-2xl border border-border bg-[var(--glass-bg)] p-4">
+              <label className="flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-muted">
+                <input
+                  type="checkbox"
+                  className="mt-1 h-4 w-4 shrink-0 rounded border-border text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/40"
+                  {...register("smsConsent")}
+                />
+                <span>
+                  I agree to receive SMS messages from {siteConfig.name} for
+                  conversations, appointment reminders, account notifications,
+                  and related service updates. Message frequency varies. Message
+                  and data rates may apply. Reply STOP to opt out; reply HELP
+                  for help. View our{" "}
+                  <Link
+                    href="/privacy-policy"
+                    className="font-medium text-primary underline-offset-2 hover:underline"
+                  >
+                    Privacy Policy
+                  </Link>{" "}
+                  and{" "}
+                  <Link
+                    href="/terms"
+                    className="font-medium text-primary underline-offset-2 hover:underline"
+                  >
+                    Terms &amp; Conditions
+                  </Link>
+                  .
+                </span>
+              </label>
+            </div>
 
             {submitError ? (
               <p className="text-sm font-medium text-red-600" role="alert">

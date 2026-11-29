@@ -140,17 +140,28 @@ export function Footer() {
           <p>
             © {year} {siteConfig.name}. All rights reserved.
           </p>
-          <p className="text-xs md:text-sm">
-            Powered by{" "}
-            <a
-              href={siteConfig.credit.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-primary transition-colors hover:text-secondary"
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs md:text-sm">
+            <Link
+              href="/privacy-policy"
+              className="transition-colors hover:text-primary"
             >
-              {siteConfig.credit.name}
-            </a>
-          </p>
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="transition-colors hover:text-primary">
+              Terms &amp; Conditions
+            </Link>
+            <p>
+              Powered by{" "}
+              <a
+                href={siteConfig.credit.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-primary transition-colors hover:text-secondary"
+              >
+                {siteConfig.credit.name}
+              </a>
+            </p>
+          </div>
         </div>
       </Container>
     </footer>

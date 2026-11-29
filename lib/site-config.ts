@@ -4,7 +4,7 @@ export const siteConfig = {
   tagline: "Medical Billing • Credentialing • Virtual Front Desk",
   description:
     "Full-service medical billing, credentialing, and virtual front desk support for healthcare providers. Increase collections, reduce denials, and get paid faster.",
-  url: "https://www.example.com",
+  url: "https://www.medsolmd.com",
   /** First number is the primary line used in short call-to-action copy. */
   phone: "410 690 0823",
   /** E.164 number for tel: links and structured data */

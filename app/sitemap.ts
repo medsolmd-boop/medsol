@@ -14,8 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/tools/revenue-leakage-calculator", priority: 0.7, changeFrequency: "monthly" },
     { path: "/about", priority: 0.7, changeFrequency: "monthly" },
     { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/privacy-policy", priority: 0.5, changeFrequency: "yearly" },
-    { path: "/terms", priority: 0.5, changeFrequency: "yearly" },
   ];
 
   return routes.map((route) => ({

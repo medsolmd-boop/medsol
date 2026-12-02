@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -198,21 +197,7 @@ export function ContactForm() {
                   conversations, appointment reminders, account notifications,
                   and related service updates. Message frequency varies. Message
                   and data rates may apply. Reply STOP to opt out; reply HELP
-                  for help. View our{" "}
-                  <Link
-                    href="/privacy-policy"
-                    className="font-medium text-primary underline-offset-2 hover:underline"
-                  >
-                    Privacy Policy
-                  </Link>{" "}
-                  and{" "}
-                  <Link
-                    href="/terms"
-                    className="font-medium text-primary underline-offset-2 hover:underline"
-                  >
-                    Terms &amp; Conditions
-                  </Link>
-                  .
+                  for help.
                 </span>
               </label>
             </div>
